@@ -5,4 +5,4 @@ I created a fully responsive static website for my TailwindCSS final exam using 
 #ResponsiveDesign 📱 #StaticWebsite 🌐 #Netlify 🚀
 #WebProject 🔥
 
-Netlify Link --> 
+Live priview Link --> tailwind-css-final-exam.vercel.app
